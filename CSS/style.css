@@ -1,0 +1,462 @@
+﻿/* ---------- GENERAL RESET ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom right, #ffdde1, #ee9ca7);
+    height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+    width: 100%;
+    height: 70px;
+    background: rgba(255, 182, 193, 0.7);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.4);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #b13078;
+    letter-spacing: 2px;
+}
+
+/* ---------- PROFILE ---------- */
+.profile-section {
+    display: flex;
+    align-items: center;
+}
+
+.profile-photo {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #b13078;
+}
+
+.username {
+    margin-left: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #b13078;
+}
+
+/* ---------- HERO SECTION ---------- */
+.hero {
+    text-align: center;
+    margin-top: 80px;
+    color: #b13078;
+}
+
+    .hero h1 {
+        font-size: 65px;
+        font-weight: 800;
+        letter-spacing: 4px;
+        text-shadow: 2px 2px 8px rgba(255, 255, 255, 0.6);
+    }
+
+    .hero p {
+        font-size: 20px;
+        margin-top: 10px;
+        color: #7a1f4d;
+        font-style: italic;
+    }
+
+/* ---------- BUTTONS ---------- */
+.hero-buttons {
+    margin-top: 30px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    margin: 8px;
+    font-weight: 600;
+    font-size: 16px;
+    background: #ffb6c1;
+    color: #7a1f4d;
+    transition: 0.3s;
+    border: 2px solid #b13078;
+}
+
+    .btn:hover {
+        background: #b13078;
+        color: white;
+        transform: scale(1.08);
+        box-shadow: 0px 6px 15px rgba(177, 48, 120, 0.3);
+    }
+
+/* ---------- ARTWORK GALLERY PAGE ---------- */
+
+.gallery-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.gallery-title {
+    font-size: 40px;
+    font-weight: 700;
+    color: #b13078;
+    margin-bottom: 24px;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    padding: 20px 40px;
+    align-items: start;
+}
+
+.art-card {
+    background: rgba(255,255,255,0.55);
+    border-radius: 16px;
+    padding: 8px;
+    box-shadow: 0 6px 18px rgba(177,48,120,0.12);
+    transition: transform .25s ease, box-shadow .25s ease;
+    overflow: hidden;
+}
+
+    .art-card img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        border-radius: 12px;
+        display: block;
+    }
+
+    .art-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 12px 30px rgba(177,48,120,0.22);
+    }
+
+/* video card */
+.video-card iframe,
+.video-card video {
+    width: 100%;
+    height: 300px;
+    border-radius: 12px;
+    border: none;
+    display: block;
+}
+
+/* ORDER PAGE STYLING */
+
+.order-header {
+    text-align: center;
+    margin-top: 40px;
+    color: #b83280; /* deep rose pink */
+}
+
+    .order-header h1 {
+        font-size: 42px;
+        font-weight: bold;
+        color: #d63384;
+    }
+
+    .order-header p {
+        font-size: 18px;
+        color: #555;
+        margin-top: 5px;
+    }
+
+.order-container {
+    margin: 40px auto;
+    width: 90%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.order-card {
+    background: #fff0f6; /* soft rose pink shade */
+    padding: 20px;
+    border-radius: 20px;
+    border: 2px solid #ffb3d9;
+    text-align: center;
+    transition: 0.3s;
+}
+
+    .order-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0px 10px 25px rgba(255, 182, 193, 0.4);
+    }
+
+.order-img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.order-card h3 {
+    margin-top: 15px;
+    font-size: 22px;
+    color: #b4005c;
+}
+
+.order-card p {
+    color: #444;
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+.price-range {
+    display: block;
+    color: #c2185b;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.order-btn {
+    background: #d63384;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+    .order-btn:hover {
+        background: #b4005c;
+    }
+
+/* EXTRA BUTTONS */
+.extra-buttons {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.extra-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #ff66b3;
+    color: white;
+    border-radius: 40px;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+    .extra-btn:hover {
+        background: #e60073;
+    }
+
+.instagram {
+    background: #ff3399;
+}
+
+/* CHAT PAGE DESIGN */
+
+.chat-section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffe0ef, #ff99cc, #ffb3d9);
+    padding: 20px;
+}
+
+.chat-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 25px;
+    width: 380px;
+    text-align: center;
+    box-shadow: 0px 8px 25px rgba(255, 105, 180, 0.4);
+}
+
+.chat-profile {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 4px solid #ff66b3;
+}
+
+.chat-card h2 {
+    color: #b4005c;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.chat-text {
+    color: #5c315e;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.chat-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.chat-btn {
+    padding: 14px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 16px;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.insta-btn {
+    background: #ff3399;
+}
+
+    .insta-btn:hover {
+        background: #cc0077;
+    }
+
+.wa-btn {
+    background: #25D366;
+}
+
+    .wa-btn:hover {
+        background: #128C7E;
+    }
+
+.email-btn {
+    background: #ff6699;
+}
+
+    .email-btn:hover {
+        background: #cc4477;
+    }
+
+.response-time {
+    margin-top: 20px;
+    color: #7a3b62;
+    font-size: 14px;
+}
+.logout-btn {
+    background: linear-gradient(135deg, #f78fb3, #f3a683);
+    border: none;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 3px 8px rgba(240, 120, 140, 0.4);
+    margin-left: 10px;
+}
+
+    .logout-btn:hover {
+        background: linear-gradient(135deg, #f368e0, #ff9f43);
+        transform: scale(1.05);
+    }
+/* ===== ORDER FORM PAGE STYLE ===== */
+
+.order-form-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffd6e5, #ffc7da);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 40px 15px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.order-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+    .order-header h1 {
+        font-size: 36px;
+        color: #d63384;
+        font-weight: 600;
+        margin-bottom: 5px;
+    }
+
+    .order-header p {
+        font-size: 15px;
+        opacity: 0.85;
+    }
+
+.order-form-container {
+    background: rgba(255, 255, 255, 0.92);
+    max-width: 520px;
+    width: 100%;
+    padding: 30px 35px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* input fields */
+
+.input-box {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 14px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 14px;
+    background: #fff;
+    transition: 0.2s;
+}
+
+    .input-box:focus {
+        border-color: #dc4c91;
+        box-shadow: 0 0 0 2px rgba(220, 76, 145, 0.15);
+    }
+
+/* Order Button */
+
+.order-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #dc4c91, #ff5fa2);
+    color: white;
+    border: none;
+    padding: 13px;
+    font-size: 15px;
+    border-radius: 25px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.order-btn:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 6px 15px rgba(220,76,145,0.4);
+    }
+
+/* Upload */
+
+input[type="file"] {
+    border: none;
+}
+
+/* Message */
+
+.msg {
+    text-align: center;
+    margin-bottom: 10px;
+    color: green;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+            
